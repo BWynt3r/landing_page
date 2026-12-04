@@ -1,0 +1,165 @@
+body {
+    font-family: Roboto, Arial, sans-serif;
+    margin: 0 auto;
+    padding: 0;
+    background-color: #F9FAF8;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.header, .footer {
+    background-color: #1F2937;
+    padding: 20px;
+    text-align: center;
+    color: #F9FAF8;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 950px;
+    margin: 0 auto;
+}
+
+.logo {
+    font-size: 24px;
+}
+
+.header-links {
+    display: flex;
+    gap: 20px;
+}
+.hero-container {
+    display: flex;
+    align-items: center;
+    width: 950px;
+    margin: 0 auto;
+    padding: 90px 0;
+}
+
+.hero-section {
+    display: flex;
+    flex-direction: column;
+}
+
+h1 {
+    font-size: 48px;
+    font-weight: bold;
+    text-align:start;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.hero-section p {
+    font-size: 18px;
+    color: #E5E7EB;
+    text-align: start;  
+    margin-top: 0;
+    margin-right: 20px;
+}
+
+button {
+    background-color: #3B82F6;
+    border: 2px solid #E5E7EB;
+    color: #E5E7EB;
+    border-radius: 3px;
+    height: 28px;
+    width: 90px;
+}
+
+.hero-section button {
+    border: none;
+}
+
+.sign-up button {
+    align-self: center;
+}
+
+.image-placeholder {
+    background-color: #595f6b;
+    width: 910px;
+    height: 230px;
+    align-self: start;
+}
+
+.main-content {
+    flex: 1;
+}
+
+.card-section {
+    display: flex;
+    justify-content: center;
+    gap: 55px;
+    margin-bottom: 100px;
+}
+
+h2 {
+    font-size: 36px;
+    Color: #1F2937;
+    font-weight: 900;
+    text-align: center; 
+    margin: 45px;
+}
+
+.card-image {
+    border: 3px solid #3B82F6;
+    border-radius: 10px; 
+    width: 150px;
+    height: 150px;
+}
+
+.card-text {
+    width: 155px;
+    text-align: center;
+}
+.quote {
+    background-color: #E5E7EB;
+    padding-top: 120px;
+    padding-bottom: 100px;
+}
+
+.quote-text {
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 300;
+    font-style: italic;
+    width: 820px;
+    margin: 0 auto;
+}
+
+.quote-author {
+    text-align: right;
+    width: 750px;
+    margin: 0 auto;
+    font-weight: 900;
+}
+
+.sign-up {
+    background-color: #3B82F6;
+    margin: 50px;
+    width: 900px;
+    display: flex;
+    margin: 90px auto;
+    border-radius: 7px;
+    justify-content: center;
+    color: #F9FAF8;
+    padding: 30px 50px;
+}
+
+.call-to-action {
+    font-size: 20px;
+    font-weight: 900;
+    margin-bottom: 0;
+}
+
+.call-to-action-subtext {
+    margin-top: 0;
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    width: 820px;
+}
